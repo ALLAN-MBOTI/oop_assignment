@@ -37,7 +37,7 @@ if __name__ == "__main__":
     phone2 = AdvancedSmartphone("Samsung", "S24 Ultra", 256, 108)
 
     print(phone1)
-    print(phone1.call("+254750606091"))
+    print(phone1.call("+254759606091"))
 
     print(phone2)
     print(phone2.take_photo())
